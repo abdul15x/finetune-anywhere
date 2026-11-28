@@ -25,7 +25,7 @@ dataset:
   size: 953
   link: "https://huggingface.co/datasets/agnialf/Internship-Job-Scam-Dataset"
 
-model_link: ""
+model_link: "https://huggingface.co/abdul15x/Internshield"
 quantization: Q4_K_M
 
 demo_video: ""
